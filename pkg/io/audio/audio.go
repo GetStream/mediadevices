@@ -1,7 +1,7 @@
 package audio
 
 import (
-	"github.com/pion/mediadevices/pkg/wave"
+	"github.com/GetStream/mediadevices/pkg/wave"
 )
 
 type Reader interface {

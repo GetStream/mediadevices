@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/pion/mediadevices/pkg/io/audio"
-	"github.com/pion/mediadevices/pkg/io/video"
-	"github.com/pion/mediadevices/pkg/prop"
+	"github.com/GetStream/mediadevices/pkg/io/audio"
+	"github.com/GetStream/mediadevices/pkg/io/video"
+	"github.com/GetStream/mediadevices/pkg/prop"
 )
 
 var (

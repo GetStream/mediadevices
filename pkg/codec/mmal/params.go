@@ -1,9 +1,9 @@
 package mmal
 
 import (
-	"github.com/pion/mediadevices/pkg/codec"
-	"github.com/pion/mediadevices/pkg/io/video"
-	"github.com/pion/mediadevices/pkg/prop"
+	"github.com/GetStream/mediadevices/pkg/codec"
+	"github.com/GetStream/mediadevices/pkg/io/video"
+	"github.com/GetStream/mediadevices/pkg/prop"
 )
 
 // Params stores libmmal specific encoding parameters.

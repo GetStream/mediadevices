@@ -10,12 +10,12 @@ import (
 	"time"
 	"unsafe"
 
+	"github.com/GetStream/mediadevices/internal/logging"
+	"github.com/GetStream/mediadevices/pkg/driver"
+	"github.com/GetStream/mediadevices/pkg/io/audio"
+	"github.com/GetStream/mediadevices/pkg/prop"
+	"github.com/GetStream/mediadevices/pkg/wave"
 	"github.com/gen2brain/malgo"
-	"github.com/pion/mediadevices/internal/logging"
-	"github.com/pion/mediadevices/pkg/driver"
-	"github.com/pion/mediadevices/pkg/io/audio"
-	"github.com/pion/mediadevices/pkg/prop"
-	"github.com/pion/mediadevices/pkg/wave"
 )
 
 const (

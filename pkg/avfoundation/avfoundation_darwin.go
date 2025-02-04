@@ -17,8 +17,8 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/pion/mediadevices/pkg/frame"
-	"github.com/pion/mediadevices/pkg/prop"
+	"github.com/GetStream/mediadevices/pkg/frame"
+	"github.com/GetStream/mediadevices/pkg/prop"
 )
 
 type MediaType C.AVBindMediaType

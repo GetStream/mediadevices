@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/pion/mediadevices/pkg/frame"
+	"github.com/GetStream/mediadevices/pkg/frame"
 )
 
 // MediaConstraints represents set of media property constraints.

@@ -3,10 +3,10 @@ package opus
 import (
 	"testing"
 
-	"github.com/pion/mediadevices/pkg/codec"
-	"github.com/pion/mediadevices/pkg/codec/internal/codectest"
-	"github.com/pion/mediadevices/pkg/prop"
-	"github.com/pion/mediadevices/pkg/wave"
+	"github.com/GetStream/mediadevices/pkg/codec"
+	"github.com/GetStream/mediadevices/pkg/codec/internal/codectest"
+	"github.com/GetStream/mediadevices/pkg/prop"
+	"github.com/GetStream/mediadevices/pkg/wave"
 )
 
 func TestShouldImplementBitRateControl(t *testing.T) {

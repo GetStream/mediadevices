@@ -1,9 +1,9 @@
 package mediadevices
 
 import (
-	"github.com/pion/mediadevices/pkg/io/audio"
-	"github.com/pion/mediadevices/pkg/io/video"
-	"github.com/pion/mediadevices/pkg/prop"
+	"github.com/GetStream/mediadevices/pkg/io/audio"
+	"github.com/GetStream/mediadevices/pkg/io/video"
+	"github.com/GetStream/mediadevices/pkg/prop"
 )
 
 // detectCurrentVideoProp is a small helper to get current video property

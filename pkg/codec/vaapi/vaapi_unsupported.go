@@ -1,3 +1,4 @@
+//go:build !dragonfly && !freebsd && !linux && !netbsd && !openbsd && !solaris
 // +build !dragonfly,!freebsd,!linux,!netbsd,!openbsd,!solaris
 
 package vaapi
@@ -8,9 +9,9 @@ import "C"
 import (
 	"errors"
 
-	"github.com/pion/mediadevices/pkg/codec"
-	"github.com/pion/mediadevices/pkg/io/video"
-	"github.com/pion/mediadevices/pkg/prop"
+	"github.com/GetStream/mediadevices/pkg/codec"
+	"github.com/GetStream/mediadevices/pkg/io/video"
+	"github.com/GetStream/mediadevices/pkg/prop"
 )
 
 var errNotSupported = errors.New("vaapi is not supported on this environment")

@@ -4,10 +4,10 @@ import (
 	"image"
 	"testing"
 
-	"github.com/pion/mediadevices/pkg/codec"
-	"github.com/pion/mediadevices/pkg/codec/internal/codectest"
-	"github.com/pion/mediadevices/pkg/frame"
-	"github.com/pion/mediadevices/pkg/prop"
+	"github.com/GetStream/mediadevices/pkg/codec"
+	"github.com/GetStream/mediadevices/pkg/codec/internal/codectest"
+	"github.com/GetStream/mediadevices/pkg/frame"
+	"github.com/GetStream/mediadevices/pkg/prop"
 )
 
 func TestEncoder(t *testing.T) {

@@ -4,7 +4,7 @@
 package vaapi
 
 import (
-	"github.com/pion/mediadevices/pkg/codec"
+	"github.com/GetStream/mediadevices/pkg/codec"
 	"testing"
 )
 

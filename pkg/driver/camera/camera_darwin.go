@@ -3,11 +3,11 @@ package camera
 import (
 	"image"
 
-	"github.com/pion/mediadevices/pkg/avfoundation"
-	"github.com/pion/mediadevices/pkg/driver"
-	"github.com/pion/mediadevices/pkg/frame"
-	"github.com/pion/mediadevices/pkg/io/video"
-	"github.com/pion/mediadevices/pkg/prop"
+	"github.com/GetStream/mediadevices/pkg/avfoundation"
+	"github.com/GetStream/mediadevices/pkg/driver"
+	"github.com/GetStream/mediadevices/pkg/frame"
+	"github.com/GetStream/mediadevices/pkg/io/video"
+	"github.com/GetStream/mediadevices/pkg/prop"
 )
 
 type camera struct {
