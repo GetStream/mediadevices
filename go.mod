@@ -1,6 +1,6 @@
 module github.com/pion/mediadevices
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/blackjack/webcam v0.6.1
@@ -13,7 +13,7 @@ require (
 	github.com/pion/rtp v1.8.9
 	github.com/pion/webrtc/v4 v4.0.5
 	github.com/stretchr/testify v1.10.0
-	golang.org/x/image v0.23.0
+	golang.org/x/image v0.38.0
 )
 
 require (
